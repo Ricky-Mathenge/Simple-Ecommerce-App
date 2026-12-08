@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="login.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <section class="outer-section">
+        <p class="top-title">Login to your account</p>
+            <section class="inner"> 
+                <div class="login-form">
+                    <form action="/login" method="POST">
+                        <input type="text" name="username" placeholder="Username" class="login-name" required>
+                        <input type="password" name="password" placeholder="Password" required>
+                        <button type="submit" class="login-button">Login</button>
+                    </form>
+                    
+                    <div class="register-link redirect-link">
+                        <p>Don't have an account? <span class="register-span">Register here</span></p>
+                    </div>
+                </div>
+
+                
+
+                <div class="registration-form">
+                    <form action="/register" method="POST">
+                        <input type="text" name="new_username" placeholder="Username" required>
+                        <input type="email" name="new_email" placeholder="Email" required>
+                        <input type="password" name="new_password" placeholder="Password" required>
+                        <button type="submit" class="register-button">Register</button>
+                    </form>
+                    <div class="login-link redirect-link">
+                        <p>Already have an account? <span class="login-span">Login here</span></p>
+                    </div>
+            </div>
+        </section>
+    </section>
+    <script src="login.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cart</title>
+        <link rel="stylesheet" href="shop.css">
+        <link rel="stylesheet" href="cart.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        
+    </head>
+    <body>
+        <header>
+        <nav>
+           <a href="shop.html"><img src="images/logo.png" alt="Zeruni Logo" class="logo"></a>
+        </nav> 
+
+            <div class="searchbar">
+                <input type="text" placeholder="Search products...">
+                 <i class="fa-solid fa-magnifying-glass"></i>
+
+                
+            </div>
+
+            <div class="secondnav">
+                <div class="cart">
+                    
+                    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> </a>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="login">
+                    <a href="login.html">Log Out</a>
+                </div>
+            </div>
+         
+        </header>
+
+        <section class="cart-section">
+           <div> 
+                <h2 class="cart-title">Shopping Cart</h2>
+           </div> 
+           <div class="inner-cart-section">
+
+                <div class="cart-items">                    
+                </div>
+                <div class="cart-total">
+                    <h3>Order Summary</h3>
+                    <div class="totals">
+                        <span class="totals-label">Totals </span> 
+                        <span id="total-amount">Ksh 0.00</span>   
+                    </div>
+                    <div class="tax">
+                        <span class="tax-label">Tax </span> 
+                        <span id="total-tax-amount">10%</span>   
+                    </div>
+                    <div class="total-due">
+                        <span class="total-due-label">Total Due </span> <br/>
+                        <span id="total-due-amount"><span class="curr">Ksh</span> <br>  0.00</span>
+                    </div> 
+                    <div class="delivery-options">
+                        <label>
+                            <input type="radio" name="delivery"  class="js-standard-option" value="standard">
+                            Standard Delivery (3-5 days)
+                        </label>
+                        <br/>
+                        <label>
+                            <input type="radio" name="delivery" class="js-express-option" value="express">
+                            Express Delivery (1-2 days)
+                        </label>
+                    </div>
+                    <div class="delivery-location">
+                        <label for="location">Delivery Location:</label>
+                        <select id="location" name="location">
+                            <option value="nairobi">Nairobi</option>
+                            <option value="mombasa">Mombasa</option>
+                            <option value="kisumu">Kisumu</option>
+                            <option value="nakuru">Nakuru</option>
+                        </select>
+                        <span id="delivery-fee">Delivery Fee: Ksh 0.00</span>
+                    </div>
+                    <div class="address">
+                        <label for="address">Delivery Adress</label>
+                        <form action="" id="address-form">
+                            <span>Phone:</span>
+                            <input type="tel" data-address-field="phone" placeholder="07XX XXX XXX">
+                            <span>Email:</span>
+                            <input type="email" data-address-field="email" placeholder="user@gmail.com.">
+                            <span>Sub County:</span>
+                            <input type="text" data-address-field="subcounty" placeholder="Choose an subcounty"> 
+                            <span>Area:</span>
+                            <input type="text" data-address-field="area" placeholder="Choose an Area">   
+                        </form>
+
+                    </div>
+                    <button id="checkout-btn" >Proceed to Checkout</button>
+                </div>
+           </div>
+            
+        </section>
+
+        <script type="module" src="checkout.js" ></script>
+    </body>
+</html>

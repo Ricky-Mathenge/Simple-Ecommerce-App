@@ -1,0 +1,276 @@
+body{
+
+    font-family: Poppins, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+header{
+ height: 90px;
+ width: 100%;
+ background-color: #03353b;   
+ display: flex;
+ flex-direction: row;
+ 
+}
+ nav{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+}
+nav a img{
+    width: 80%;
+    
+}
+.searchbar{
+    flex: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    
+}
+
+.searchbar input[type="text"]{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    padding-right: 35px; 
+    height: 20px;
+  
+}
+.searchbar i{
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    padding: 7px;
+    border-radius: 5px;
+    color: rgb(2, 2, 2);
+    position: absolute;
+    right: 6px;
+    top: 58%;
+    transform: translateY(-50%);
+     
+}
+header .secondnav{
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.secondnav div {
+    position: relative;
+}
+.secondnav a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.cart a{
+    font-size: large;
+    color:#dde00d;
+}
+.cart-count {
+   
+   color: white;
+   font-size: 14px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+.page-title {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+
+
+
+.checkout-products-details {
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.products-summary {
+    width: 60%;
+}
+#shopping-cart {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+}
+#shopping-cart .item {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: 40px;
+
+}
+.item .img {
+    width: 15%;
+}
+.item .name {
+    width: 45%;
+}
+.item .qty {
+    width: 10%;
+}
+.item .total-price {
+    width: 30%;
+}
+
+.item img {
+    width: 70px;
+    border-radius: 50%;
+}
+.item span {
+    font-size: 14px;
+}
+.item span strong {
+    font-weight: 600;
+}
+
+
+
+
+.billing-section {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.total-amount {
+    font-weight: 600;
+    font-size: 2rem;
+}
+.coupon-area {
+    width: 95%;
+}
+.coupon-form {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(221, 221, 221, 0.527);
+    padding: 0px 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.coupon-form span i{
+    color: gray;
+    font-size: 20px;
+}
+.coupon-form input {
+    height: 40px;
+    border: none;
+    font-size: 16px;
+    width: 60%;
+    padding: 10px 20px;
+
+}
+.coupon-form input:focus-visible {
+    outline: none;
+}
+.coupon-form button {
+    height: 30px;
+    padding: 0px 20px;
+    background: none;
+    border: none;
+    font-weight: 600;
+}
+.pay-now {
+    height: 50px;
+    background-color: #03353b;
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+
+}
+
+
+
+
+
+.delivery-details
+{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 30vh;
+    column-gap: 30px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+.delivery-details div 
+{
+    height: 95%;
+    width: 25%;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid rgba(214, 214, 214, 0.603);
+    border-radius: 20px;
+   
+}
+
+.delivery-option span, .delivery-address span{
+    padding: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #03353b;
+  
+}
+.delivery-option i, .delivery-address i{
+
+    color: rgb(255, 255, 255);
+    font-size: large;
+  
+}
+.delivery-option .sp, .delivery-address .sp {
+    font-size: large;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0;
+}
+.delivery-option p, .delivery-address p {
+    text-align: center;
+    font-size: small;
+    width: 60%;
+}
+.payment-channels {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start !important;
+    row-gap: 20px;
+}
+.payment-channels p {
+    font-size: small;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+.payment-channels i {
+    font-size: 20px;
+    margin-right: 10px;
+    color: rgb(209, 127, 3);
+}
+.payment-channels label {
+    font-size: 14px;
+}

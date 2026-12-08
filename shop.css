@@ -1,0 +1,145 @@
+body{
+    background-color: rgb(247, 249, 252);
+    font-family: Poppins, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+ height: 90px;
+ width: 100%;
+ background-color: #03353b;   
+ display: flex;
+ flex-direction: row;
+ 
+}
+ nav{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+}
+nav img{
+    height: 80%;
+    
+}
+.searchbar{
+    flex: 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    
+}
+.searchbar input[type="text"]{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    padding-right: 35px; 
+    height: 20px;
+  
+}
+.searchbar i{
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    padding: 7px;
+    border-radius: 5px;
+    color: rgb(2, 2, 2);
+    position: absolute;
+    right: 6px;
+    top: 58%;
+    transform: translateY(-50%);
+     
+}
+header .secondnav{
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.secondnav div {
+    position: relative;
+}
+.secondnav a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.cart a{
+    font-size: large;
+    color:#dde00d;
+}
+.cart-count {
+   
+   color: white;
+   font-size: 14px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.secondnav .login {
+    width: auto;
+}
+
+
+.shopsection{ 
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+.sectiontitle{
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.innershop {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+    row-gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: left;
+}
+.product{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(254, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.041);
+    justify-content: space-between;
+    flex: 1;
+}
+.product img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.product h3{
+    font-size: 16px;
+    margin: 10px 0;
+}
+.product p{
+    font-size: 14px;
+    color: #666;
+}
+.product button{
+    padding: 10px 20px;
+    background-color: #03353b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.added-to-cart{
+    background: rgb(197, 197, 197);
+    color:rgb(29, 29, 29);
+}

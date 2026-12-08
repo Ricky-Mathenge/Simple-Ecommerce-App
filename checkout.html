@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+   
+    <link rel="stylesheet" href="checkout.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Check Out</title>
+</head>
+<body>
+    <header>
+        <nav>
+           <a href="shop.html"><img src="images/logo.png" alt="Zeruni Logo" class="logo"></a>
+        </nav> 
+
+            <div class="searchbar">
+                <input type="text" placeholder="Search products...">
+                 <i class="fa-solid fa-magnifying-glass"></i>
+
+                
+            </div>
+
+            <div class="secondnav">
+                <div class="cart">
+                    
+                    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> </a>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="login">
+                   <a href="login.html">Log Out</a>
+                </div>
+            </div>
+         
+    </header>
+
+    <p class="page-title">Order Summary</p> 
+
+    <section class="checkout-products-details">
+        <div class="products-summary">
+            <div id="shopping-cart">
+            </div>
+            
+            <button>Shop More</button>
+        </div>
+        <div class="billing-section">
+            <p class="total-amount">Ksh. 1,948.83</p>
+            <div class="coupon-area">
+                <div class="coupon-form">
+                    <span><i class="fa fa-ticket" aria-hidden="true"></i></span>
+                    <input type="" name="coupon" placeholder="Enter Coupon here">
+                    <button>Apply</button>
+                </div>
+            </div>
+            <button class="pay-now">Pay Now</button>
+        </div>
+
+    </section>
+
+
+    <section class="delivery-details">
+        <div class="delivery-option">
+            <span>
+                <i class="fa-regular fa-truck"></i>
+            </span>
+            
+            <p class="sp">Delivery Option</p>
+            <p class="Checkout-delivery-option">Delivery between 19 November and 21 November</p>
+        </div>
+        <div class="delivery-address">
+
+            <span>
+                <i class="fa-regular fa-address-card"></i>
+            </span>
+            <p class="sp">User's Address</p>
+            <p class="user-adress">Githurai | Nairobi - Kahawa west/Githurai 44 | +254 704024544</p>
+        </div>
+        <div class="payment-channels">
+            <p>Payment Method</p>
+            <label>
+                <i class="fa-brands fa-cc-paypal"></i>
+                <input type="radio" name="payment-gateway">
+                Paypal
+            </label>
+            <label>
+                <i class="fa fa-credit-card" aria-hidden="true"></i>
+                <input type="radio" name="payment-gateway">
+                Bank 
+            </label>
+             <label>
+                <i class="fa-regular fa-money-bill-1"></i>
+                <input type="radio" name="payment-gateway">
+                M-pesa
+            </label>
+            
+        </div>
+    </section>
+
+
+    
+    <script type="module" src="payment.js"></script>
+</body>
+</html>
